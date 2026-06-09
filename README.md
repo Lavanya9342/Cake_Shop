@@ -1,16 +1,24 @@
-# React + Vite
+Sweet Bites - Cake Shop Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ Live Demo
+You can view the live project here: [ https://sweetbites-website.netlify.app/ ]
 
-Currently, two official plugins are available:
+  A modern, responsive e-commerce frontend application built with ReactJS. This project showcases a seamless user experience for browsing cakes, managing a shopping cart, and placing custom orders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Key Features
+  Dynamic Routing: Smooth navigation between Home, Menu, Cart, and Contact pages using React Router.
 
-## React Compiler
+  Global State Management: Used Context API to handle cart items globally across the application.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+  Persistent Cart: Integration with LocalStorage ensures cart data remains even after page refreshes.
 
-## Expanding the ESLint configuration
+  Fully Responsive: Mobile-first design, optimized for both desktop and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+  User Feedback: Custom toast notifications for adding items to the cart and order confirmation.
+
+🛠 Tech Stack
+  Frontend: ReactJS, JavaScript (ES6+), HTML5, CSS3.
+
+  Routing: React Router DOM.
+
+  State Management: React Context API.
